@@ -1,0 +1,12 @@
+[submodule "A/cli"]
+	path = A/cli
+	url = https://github.com/walle250ai/cli
+[submodule "A/ir-sim"]
+	path = A/ir-sim
+	url = https://github.com/walle250ai/ir-sim
+[submodule "A/lerobot"]
+	path = A/lerobot
+	url = https://github.com/walle250ai/lerobot
+[submodule "B/cli"]
+	path = B/cli
+	url = https://github.com/walle250ai/cli
